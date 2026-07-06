@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Daniel Zamyatin - AI-Native Frontend / Full-Stack Engineer focused on product UI, automation, DevOps and cloud delivery."
+    />
+    <title>Daniel Zamyatin - AI-Native Full-Stack Engineer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-elevated="false">
+      <a class="brand" href="#top" aria-label="Daniel Zamyatin home">
+        <span class="brand-mark">DZ</span>
+        <span>Daniel Zamyatin</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="availability">Marbella / Malaga, Spain - Remote EU timezone</p>
+          <h1>AI-Native Frontend / Full-Stack Engineer</h1>
+          <p class="lead">
+            I build practical product systems that connect modern web apps, APIs,
+            databases, queues, cloud infrastructure and AI-assisted automation.
+          </p>
+          <div class="hero-actions" aria-label="Contact actions">
+            <a class="button primary" href="mailto:zamyatin.daniel@gmail.com">Email Daniel</a>
+            <a class="button secondary" href="https://github.com/ViVaLaDaniel" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://linkedin.com/in/zamyatindaniel" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="system-panel" aria-label="Engineering focus summary">
+          <div class="panel-header">
+            <span>delivery stack</span>
+            <span>production-minded</span>
+          </div>
+          <div class="system-map">
+            <div class="node strong">Next.js / React / TypeScript</div>
+            <div class="connector"></div>
+            <div class="node">Supabase / PostgreSQL / RLS</div>
+            <div class="connector split"></div>
+            <div class="node">Queues / Workers / Webhooks</div>
+            <div class="connector"></div>
+            <div class="node strong">Vercel / Docker / DigitalOcean / Hetzner</div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="proof-strip" aria-label="Positioning summary">
+        <div>
+          <strong>Frontend depth</strong>
+          <span>Responsive UI, component architecture, product flows</span>
+        </div>
+        <div>
+          <strong>Integration ownership</strong>
+          <span>APIs, webhooks, auth, Google Workspace, Telegram approvals</span>
+        </div>
+        <div>
+          <strong>DevOps discipline</strong>
+          <span>Docker, CI/CD, monitoring, health checks, production verification</span>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-heading">
+          <p>Selected work</p>
+          <h2>Real systems, not tutorial demos.</h2>
+        </div>
+        <div class="project-list">
+          <article class="project-row">
+            <div>
+              <h3>DSGVO Scanner</h3>
+              <p>GDPR compliance SaaS for website privacy audits, evidence capture, reporting, white-label flows and monetization.</p>
+            </div>
+            <ul>
+              <li>Next.js App Router, TypeScript, Supabase/PostgreSQL, Paddle, Resend and Sentry.</li>
+              <li>Hybrid runtime: Vercel web app plus Docker-based Playwright scanner on DigitalOcean.</li>
+              <li>Built queues, scan status tracking, RLS, signed webhooks, SSRF constraints, retries and deployment checks.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>AI Office</h3>
+              <p>Client intake, CRM, calendar and Google Workspace automation with controlled human approval flows.</p>
+            </div>
+            <ul>
+              <li>Connected Gmail, n8n, Google Sheets, Drive, Calendar, Tasks, Telegram and AI-assisted workflows.</li>
+              <li>Created email classification, deterministic acknowledgements, CRM logging and client profile documents.</li>
+              <li>Separated low-risk automation from client-facing actions that require Telegram approval.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>OpenClaw Operator Stack</h3>
+              <p>Private AI operator stack on Hetzner Ubuntu VPS for automation, model routing and operational workflows.</p>
+            </div>
+            <ul>
+              <li>Operated Docker, n8n, Telegram, Google Workspace and multiple model providers.</li>
+              <li>Debugged SSH, Docker Compose, container logs, env variables, OAuth scopes, webhook URLs and API failures.</li>
+              <li>Defined safer operating rules, provider routing, health checks and controlled external actions.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>SMPP / SMS Relay Router</h3>
+              <p>Architecture for an in-house SMS gateway and relay backend with durable routing and outage isolation.</p>
+            </div>
+            <ul>
+              <li>Scoped inbound SMPP/HTTP, provider workers, billing, logging, rate limits and future DLR support.</li>
+              <li>Proposed PostgreSQL for durable state and Redis or RabbitMQ/Streams for buffering and rate control.</li>
+              <li>Identified DLR design risks and operations questions before implementation.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section two-column" id="skills">
+        <div class="section-heading">
+          <p>Core skills</p>
+          <h2>Comfortable across UI, APIs, automation and delivery.</h2>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-block">
+            <h3>Frontend</h3>
+            <p>Next.js, React, TypeScript, JavaScript, Tailwind CSS, Shadcn UI, Framer Motion, responsive UI and component architecture.</p>
+          </div>
+          <div class="skill-block">
+            <h3>Backend & APIs</h3>
+            <p>Node.js, Express, Python/FastAPI concepts, REST, GraphQL, webhooks, auth flows, service boundaries and integration clients.</p>
+          </div>
+          <div class="skill-block">
+            <h3>Data & queues</h3>
+            <p>PostgreSQL, Supabase, RLS, Redis, BullMQ, RabbitMQ/Redis Streams concepts, state models, audit logs and idempotency.</p>
+          </div>
+          <div class="skill-block">
+            <h3>AI & automation</h3>
+            <p>n8n, OpenAI API, Gemini, Telegram Bot API, Google Workspace APIs, deterministic workflows and approval gates.</p>
+          </div>
+          <div class="skill-block">
+            <h3>DevOps & quality</h3>
+            <p>Docker, Docker Compose, Ubuntu VPS, Hetzner, DigitalOcean, Vercel, GitHub Actions, CI/CD, Sentry, Playwright and Vitest.</p>
+          </div>
+          <div class="skill-block">
+            <h3>Product ownership</h3>
+            <p>Business-flow mapping, architecture decisions, security constraints, deployment checks, documentation and final delivery.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section approach">
+        <div class="section-heading">
+          <p>Architecture approach</p>
+          <h2>Design the flow before writing the code.</h2>
+        </div>
+        <div class="approach-grid">
+          <div>Product and API-first design from business flow, data model and contracts.</div>
+          <div>Separate UI, database/auth, long-running jobs, integrations and worker runtimes when reliability requires it.</div>
+          <div>Queue-backed processing for scans, retries, status tracking and audit-friendly logs.</div>
+          <div>Typed payloads, OAuth scope control, webhook verification, timeouts, rate-limit handling and structured errors.</div>
+          <div>Human-in-the-loop automation for important client-facing actions.</div>
+          <div>Production discipline: Dockerized services, CI/CD, Sentry, health checks and rollback thinking.</div>
+        </div>
+      </section>
+
+      <section class="section timeline" id="experience">
+        <div class="section-heading">
+          <p>Experience</p>
+          <h2>Builder background with operational discipline.</h2>
+        </div>
+        <div class="timeline-list">
+          <article>
+            <time>2022 - Present</time>
+            <h3>Independent Frontend / Full-Stack / AI Automation Engineer</h3>
+            <p>Built production web products across compliance SaaS, hospitality consulting, AI tooling, CRM integrations, e-commerce and operator workflows.</p>
+          </article>
+          <article>
+            <time>2020 - 2022</time>
+            <h3>Shopify Theme Developer</h3>
+            <p>Built custom Online Store 2.0 sections and storefront logic with Liquid, JavaScript, Tailwind CSS and small Node.js utilities.</p>
+          </article>
+          <article>
+            <time>Earlier</time>
+            <h3>High-pressure operations and kitchen leadership</h3>
+            <p>Developed ownership, quality discipline, team coordination, pressure management and calm problem solving in fast-paced environments.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="availability">Available for remote EU timezone or hybrid roles in Malaga / Marbella / Spain.</p>
+          <h2>Let’s talk about product engineering, AI automation or full-stack delivery.</h2>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:zamyatin.daniel@gmail.com">zamyatin.daniel@gmail.com</a>
+          <a href="tel:+34642370671">+34 642 37 06 71</a>
+          <a href="https://github.com/ViVaLaDaniel" target="_blank" rel="noreferrer">github.com/ViVaLaDaniel</a>
+          <a href="https://linkedin.com/in/zamyatindaniel" target="_blank" rel="noreferrer">linkedin.com/in/zamyatindaniel</a>
+          <p>English professional working proficiency · Russian native · Ukrainian native · Polish conversational · Spanish improving</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Daniel Zamyatin</span>
+      <span>AI-Native Frontend / Full-Stack Engineer</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
