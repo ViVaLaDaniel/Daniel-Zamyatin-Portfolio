@@ -19,6 +19,7 @@
       <nav class="nav" aria-label="Primary navigation">
         <a href="#work">Work</a>
         <a href="#skills">Skills</a>
+        <a href="#contributions">Open source</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -30,10 +31,11 @@
           <p class="availability">Marbella / Malaga, Spain - Remote EU timezone</p>
           <h1>AI Automation &amp; Business Systems Builder</h1>
           <p class="lead">
-            I combine hands-on hospitality operations with AI-assisted product development to turn manual business processes into practical workflows, integrations and digital tools. Open to paid implementation, junior engineering and project-based collaboration.
+            I combine hands-on hospitality operations with AI-assisted product development to turn business processes into practical systems. My work spans client automation with n8n, messaging and API integrations, voice AI, restaurant websites and digital products. I enjoy learning new tools, investigating bugs and building useful solutions. Open to paid implementation, junior engineering and project-based collaboration.
           </p>
           <div class="hero-actions" aria-label="Contact actions">
-            <a class="button primary" href="mailto:zamyatin.daniel@gmail.com">Email Daniel</a>
+            <a class="button primary" href="./Daniel_Zamyatin_Autoflow_CV.pdf" download="Daniel_Zamyatin_CV.pdf">Download CV (PDF)</a>
+            <a class="button secondary" href="mailto:zamyatin.daniel@gmail.com">Email Daniel</a>
             <a class="button secondary" href="https://github.com/ViVaLaDaniel" target="_blank" rel="noreferrer">GitHub</a>
             <a class="button secondary" href="https://linkedin.com/in/zamyatindaniel" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
@@ -63,7 +65,7 @@
         </div>
         <div>
           <strong>Workflow integration</strong>
-          <span>APIs, webhooks, auth, Google Workspace, Telegram approvals</span>
+          <span>n8n, REST APIs, webhooks, Telegram, WhatsApp, voice AI and Google Workspace</span>
         </div>
         <div>
           <strong>Reliability mindset</strong>
@@ -97,6 +99,54 @@
               <li>Connected Gmail, n8n, Google Sheets, Drive, Calendar, Tasks, Telegram and AI-assisted workflows.</li>
               <li>Created email classification, deterministic acknowledgements, CRM logging and client profile documents.</li>
               <li>Separated low-risk automation from client-facing actions that require Telegram approval.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>Client workflow automation &amp; messaging</h3>
+              <p><strong>Business problem:</strong> fragmented client conversations, repetitive data entry and disconnected tools.</p>
+              <p>Reported hands-on client work configuring n8n workflows, Telegram, WhatsApp, external APIs and social-media integrations. Focused on routing information and reducing manual handoffs.</p>
+            </div>
+            <ul>
+              <li>Workflow mapping, trigger setup, API connections and webhook-based integrations.</li>
+              <li>Messaging, notifications, CRM handoffs and controlled human review.</li>
+              <li>Client configurations are private; scope and commercial outcomes are not publicly disclosed.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>Voice AI for hospitality</h3>
+              <p><strong>Demonstration project:</strong> a restaurant phone assistant for reservation-related workflows, with a focus on safe handling of exceptions.</p>
+              <p>Worked on Retell AI demonstration-agent diagnosis and integration design.</p>
+            </div>
+            <ul>
+              <li>Retell AI, signed gateway, Google Sheets, Calendar and Telegram in the documented demo architecture.</li>
+              <li>Investigated booking flows, webhook reliability, escalation and integration boundaries.</li>
+              <li>Demo environment, not a claim of a live booking integration or production deployment.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>Hospitality websites &amp; digital menus</h3>
+              <p><strong>Business problem:</strong> customers need a clear mobile journey from a restaurant website to its menu and contact options.</p>
+              <p>Built and adapted websites, menu pages and digital customer journeys for hospitality projects. Applied practical experience in menu structure and service operations to the interface.</p>
+            </div>
+            <ul>
+              <li>Mobile-friendly pages, menu navigation, clear calls to action and contact flows.</li>
+              <li>Restaurant menu and presentation repositories; client-specific artifacts remain private where appropriate.</li>
+              <li>Commercial adoption and conversion results are not independently verified.</li>
+            </ul>
+          </article>
+          <article class="project-row">
+            <div>
+              <h3>Chef OS &amp; restaurant operations systems</h3>
+              <p><strong>Prototype:</strong> digital tools for kitchen teams, shift tasks, prep planning, recipe standards and stock visibility.</p>
+              <p>Translate real operational requirements into mobile-first product flows and data models.</p>
+            </div>
+            <ul>
+              <li>React, Vite, Tailwind and Supabase; documented prototype and database migrations.</li>
+              <li>Restaurant roles, task workflows, preparation and inventory concepts.</li>
+              <li>Prototype evidence, not a claim of live multi-restaurant adoption.</li>
             </ul>
           </article>
           <article class="project-row">
@@ -144,16 +194,29 @@
           </div>
           <div class="skill-block">
             <h3>AI & automation</h3>
-            <p>n8n, OpenAI API, Gemini, Telegram Bot API, Google Workspace APIs, deterministic workflows and approval gates.</p>
+            <p>n8n, Retell AI, OpenAI API, Gemini, Telegram Bot API, WhatsApp integrations, Google Workspace APIs, social-media integrations, deterministic workflows and approval gates.</p>
           </div>
           <div class="skill-block">
             <h3>DevOps & quality</h3>
-            <p>Docker, Docker Compose, Ubuntu VPS, Hetzner, DigitalOcean, Vercel, GitHub Actions, CI/CD, Sentry, Playwright and Vitest.</p>
+            <p>Docker, Docker Compose, Ubuntu VPS, Hetzner, DigitalOcean, Vercel, GitHub Actions, CI/CD, Sentry, Playwright and Vitest; issue investigation, reproduction, code review and pull-request workflows.</p>
           </div>
           <div class="skill-block">
             <h3>Product ownership</h3>
             <p>Business-flow mapping, architecture decisions, security constraints, deployment checks, documentation and final delivery.</p>
           </div>
+        </div>
+      </section>
+
+      <section class="section" id="contributions">
+        <div class="section-heading">
+          <p>Open-source contributions</p>
+          <h2>Investigating problems, proposing fixes and contributing with AI-assisted development.</h2>
+        </div>
+        <p>Selected public pull requests submitted through my GitHub account. The linked merged PRs are verifiable contributions; other proposals are shown without claiming acceptance.</p>
+        <div class="project-list">
+          <article class="project-row"><div><h3>Astro</h3><p>Cloudflare preview configuration and documentation: allowedHosts support.</p></div><ul><li><a href="https://github.com/withastro/astro/pull/16290" target="_blank" rel="noopener noreferrer">Implementation PR #16290 (merged)</a></li><li><a href="https://github.com/withastro/docs/pull/13728" target="_blank" rel="noopener noreferrer">Documentation PR #13728 (merged)</a></li></ul></article>
+          <article class="project-row"><div><h3>Stellar DEX Chat</h3><p>Chat error boundary fallback.</p></div><ul><li><a href="https://github.com/leojay-net/Stellar-Dex-Chat/pull/28" target="_blank" rel="noopener noreferrer">PR #28 (merged)</a></li></ul></article>
+          <article class="project-row"><div><h3>Twenty CRM &amp; Supabase MCP</h3><p>Submitted proposals involving OAuth integrations, scope guidance and code consistency. Closed PRs do not imply acceptance.</p></div><ul><li><a href="https://github.com/twentyhq/twenty/pull/19859" target="_blank" rel="noopener noreferrer">Twenty CRM OAuth2 PR #19859 (closed)</a></li><li><a href="https://github.com/supabase/mcp/pull/240" target="_blank" rel="noopener noreferrer">Supabase MCP PR #240 (closed)</a></li></ul></article>
         </div>
       </section>
 
@@ -181,7 +244,7 @@
           <article>
             <time>Independent projects</time>
             <h3>Independent AI Automation &amp; Product Development</h3>
-            <p>Independent projects and AI-assisted development across compliance tooling, hospitality consulting, CRM integrations and operational workflows. Open to demonstrating current skills in a practical assessment.</p>
+            <p>Independent client work and AI-assisted development across compliance tooling, hospitality consulting, messaging and voice AI, CRM integrations and operational workflows. I enjoy exploring new technology and solving practical problems, including GitHub issue investigation and open-source contributions. Open to demonstrating current skills in a practical assessment.</p>
           </article>
           <article>
             <time>Earlier web projects</time>
@@ -191,7 +254,7 @@
           <article>
             <time>Earlier</time>
             <h3>High-pressure operations and kitchen leadership</h3>
-            <p>Developed ownership, quality discipline, team coordination, pressure management and calm problem solving in fast-paced environments.</p>
+            <p>Hospitality and catering experience since 2010 across Ukraine, Poland and Spain: kitchen leadership, team coordination, production planning, HACCP, procurement and cost control. Previous CVs report high-volume service for 200+ guests per day and coordination of production for 50+ corporate events; these are reported historical figures.</p>
           </article>
         </div>
       </section>
@@ -202,6 +265,7 @@
           <h2>Let’s discuss a business workflow, a practical assessment or an implementation project.</h2>
         </div>
         <div class="contact-card">
+          <a class="button primary" href="./Daniel_Zamyatin_Autoflow_CV.pdf" download="Daniel_Zamyatin_CV.pdf">Download CV (PDF)</a>
           <a href="mailto:zamyatin.daniel@gmail.com">zamyatin.daniel@gmail.com</a>
           <a href="tel:+34642370671">+34 642 37 06 71</a>
           <a href="https://github.com/ViVaLaDaniel" target="_blank" rel="noreferrer">github.com/ViVaLaDaniel</a>
