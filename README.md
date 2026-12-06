@@ -28,3 +28,9 @@ This is a dependency-free static site. It can be deployed to GitHub Pages, Verce
 ## Evidence policy
 
 Case summaries distinguish reported contributions, architecture studies and verified demonstrations. Private or transferred systems are not published without permission. `case-ai-office.html` describes a synthetic assessment scenario, not a live client deployment.
+
+## PDF portfolio and analytics
+
+- `Daniel_Zamyatin_Portfolio_Expanded.pdf`: expanded six-page portfolio, with 10 cases and five linked external PRs.
+- Both content pages include the standard static HTML Vercel Web Analytics snippet; the privacy notice is available from both pages.
+- Activation is separate: in Vercel, open the project's Analytics tab, choose Enable, then redeploy. Confirm the script request and a pageview event before marking analytics operational. No session replay or custom events are installed. For current setup see https://vercel.com/docs/analytics/quickstart.
