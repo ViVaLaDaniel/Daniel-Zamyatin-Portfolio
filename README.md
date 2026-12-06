@@ -1,6 +1,6 @@
 # Daniel Zamyatin Portfolio
 
-Concise professional portfolio site for Daniel Zamyatin, AI-Native Frontend / Full-Stack Engineer.
+Concise professional portfolio site for Daniel Zamyatin, AI Automation & Business Systems Builder.
 
 ## Run locally
 
@@ -24,3 +24,7 @@ Then open `http://localhost:4173`.
 ## Deployment
 
 This is a dependency-free static site. It can be deployed to GitHub Pages, Vercel, Netlify, Cloudflare Pages, or any static host.
+
+## Evidence policy
+
+Case summaries distinguish reported contributions, architecture studies and verified demonstrations. Private or transferred systems are not published without permission. `case-ai-office.html` describes a synthetic assessment scenario, not a live client deployment.
